@@ -144,9 +144,6 @@ GROUP BY C.customer_id, C.name
 ORDER BY total_spent DESC
 LIMIT 1;
 
---9. Calculate the stock remaining after fulfilling all orders
-SELECT 
 
-SELECT * FROM Orders;
 
 
